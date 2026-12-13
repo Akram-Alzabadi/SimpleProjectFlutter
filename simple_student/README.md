@@ -1,16 +1,45 @@
-# simple_student
+# Simple Student
 
-A new Flutter project.
+تطبيق Flutter تعليمي لإدارة قائمة طلاب بسيطة، يوضح أساسيات بناء واجهات متعددة الشاشات وإدارة الحالة باستخدام Provider.
 
-## Getting Started
+## المميزات
 
-This project is a starting point for a Flutter application.
+- عرض بيانات الطلاب في قائمة.
+- إضافة طالب جديد.
+- تعديل طالب موجود بالضغط عليه.
+- تخزين البيانات مؤقتًا داخل الذاكرة أثناء تشغيل التطبيق.
 
-A few resources to get you started if this is your first Flutter project:
+## المفاهيم المستخدمة
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Widgets الأساسية مثل `Scaffold` و`TextField` و`ListView`.
+- التنقل بين الشاشات باستخدام `Navigator`.
+- نماذج البيانات وتحويلها إلى/من `Map`.
+- إدارة الحالة بـ `ChangeNotifier` و`Provider`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## تشغيل المشروع
+
+```bash
+cd simple_student
+flutter pub get
+flutter run
+```
+
+## الاختبارات والتحليل
+
+```bash
+flutter analyze
+flutter test
+```
+
+## هيكل المجلدات
+
+```text
+lib/
+├── main.dart                  # تشغيل التطبيق وتهيئة Provider
+├── home_screen.dart           # عرض قائمة الطلاب
+├── edit_student_screen.dart   # إضافة وتعديل بيانات الطالب
+├── student_model.dart         # نموذج بيانات الطالب
+└── student_provider.dart      # إدارة قائمة الطلاب
+```
+
+للمزيد من المعلومات عن Flutter، راجع [توثيق Flutter الرسمي](https://docs.flutter.dev/).
