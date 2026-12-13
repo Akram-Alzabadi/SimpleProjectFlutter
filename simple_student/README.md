@@ -156,10 +156,10 @@ simple_student/
 <h2 dir="rtl" align="right">📦 الاعتماديات المستخدمة</h2>
 
 <ul dir="rtl" align="right">
-  <li><bdi dir="ltr">provider: ^6.1.2</bdi>.</li>
-  <li><bdi dir="ltr">cupertino_icons: ^1.0.8</bdi>.</li>
-  <li><bdi dir="ltr">flutter_lints: ^5.0.0</bdi> للتحليل.</li>
-  <li><bdi dir="ltr">flutter_test</bdi> لكتابة الاختبارات.</li>
+  <li><bdi dir="ltr">provider: ^6.1.2</bdi></li>
+  <li><bdi dir="ltr">cupertino_icons: ^1.0.8</bdi></li>
+  <li><bdi dir="ltr">flutter_lints: ^5.0.0</bdi> للتحليل</li>
+  <li><bdi dir="ltr">flutter_test</bdi> لكتابة الاختبارات</li>
 </ul>
 
 <h2 dir="rtl" align="right">🔮 أفكار للتطوير للمبتدئين</h2>
