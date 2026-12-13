@@ -38,8 +38,32 @@
 <h2 dir="rtl" align="right">📸 لقطات التطبيق</h2>
 
 <p dir="rtl" align="right">
-يمكنك إضافة لقطات شاشة للتطبيق داخل مجلد <bdi dir="ltr">screenshots</bdi> واستخدامها هنا.
+لقطات حقيقية من واجهات التطبيق تساعدك على استعراض رحلة الاستخدام قبل تشغيل الكود:
 </p>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/home.png" width="280" alt="قائمة الطلاب">
+      <br>
+      <b>قائمة الطلاب</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/add_student.png" width="280" alt="إضافة طالب">
+      <br>
+      <b>إضافة طالب جديد</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/edit_student.png" width="280" alt="تعديل بيانات الطالب">
+      <br>
+      <b>تعديل بيانات الطالب</b>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 <h2 dir="rtl" align="right">✨ المميزات الحالية</h2>
 
@@ -159,4 +183,6 @@ simple_student/
 
 <p dir="rtl" align="center">
 مشروع بسيط ومناسب للمبتدئين للتعلم والتدريب على تطوير تطبيقات <bdi dir="ltr">Flutter</bdi>.
+<br>
+إذا أعجبك المشروع، شاركه مع زملائك وأضف له نجمة ⭐ لتشجيع المزيد من المشاريع التعليمية.
 </p>
