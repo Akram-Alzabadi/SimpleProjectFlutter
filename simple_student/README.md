@@ -3,29 +3,50 @@
 # Simple Student
 
 <p dir="rtl" align="center">
-تطبيق تدريبي مبني باستخدام <bdi dir="ltr">Flutter</bdi> و<bdi dir="ltr">Dart</bdi> لإدارة بيانات الطلاب بسهولة ووضوح.
+مشروع <bdi dir="ltr">Flutter</bdi> بسيط للمبتدئين لإدارة بيانات الطلاب والتدرب على عرض الشاشات وإضافة البيانات وتعديلها باستخدام <bdi dir="ltr">Provider</bdi>.
 </p>
 
-[![Flutter](https://img.shields.io/badge/Flutter-Mobile%20Development-02569B?logo=flutter&logoColor=white)](https://flutter.dev/)
-[![Dart](https://img.shields.io/badge/Dart-Programming%20Language-0175C2?logo=dart&logoColor=white)](https://dart.dev/)
-[![Provider](https://img.shields.io/badge/Provider-State%20Management-42A5F5)](https://pub.dev/packages/provider)
+p align="center">
+  <img src="assets/screenshots/splash.jpg" width="140" />
+  <img src="assets/screenshots/onboarding_1.jpg" width="140" />
+  <img src="assets/screenshots/onboarding_2.jpg" width="140" />
+  
+</p>
 
 </div>
+
+<h2 dir="rtl" align="right">🎓 مناسب للمبتدئين</h2>
+
+<p dir="rtl" align="right">
+صُمم <bdi dir="ltr">Simple Student</bdi> خصيصًا للمبتدئين في تطوير تطبيقات <bdi dir="ltr">Flutter</bdi>. يستخدم المشروع مفاهيم واضحة وسهلة الفهم، مثل بناء واجهات المستخدم، والتنقل بين الشاشات، وإدارة البيانات داخل التطبيق.
+</p>
+
+<p dir="rtl" align="right">
+يمكن للمبتدئين البدء بتشغيل المشروع، ثم قراءة ملفات مجلد <bdi dir="ltr">lib</bdi> بالترتيب التالي:
+</p>
+
+<ol dir="rtl" align="right">
+  <li><bdi dir="ltr">main.dart</bdi> — تشغيل التطبيق وتوفير <bdi dir="ltr">Provider</bdi>.</li>
+  <li><bdi dir="ltr">student_model.dart</bdi> — معرفة شكل بيانات الطالب.</li>
+  <li><bdi dir="ltr">student_provider.dart</bdi> — فهم إضافة وتعديل البيانات.</li>
+  <li><bdi dir="ltr">home_screen.dart</bdi> — عرض الطلاب داخل قائمة.</li>
+  <li><bdi dir="ltr">edit_student_screen.dart</bdi> — فهم الإضافة والتعديل والتنقل.</li>
+</ol>
 
 <h2 dir="rtl" align="right">📖 نبذة عن التطبيق</h2>
 
 <p dir="rtl" align="right">
-يتيح <bdi dir="ltr">Simple Student</bdi> عرض قائمة الطلاب وإضافة طالب جديد وتعديل بيانات طالب موجود. صُمم المشروع كمثال مبسط لفهم <bdi dir="ltr">Provider</bdi> والتنقل بين الشاشات في تطبيقات <bdi dir="ltr">Flutter</bdi>.
+يتيح <bdi dir="ltr">Simple Student</bdi> عرض قائمة الطلاب وإضافة طالب جديد وتعديل بيانات طالب موجود. صُمم التطبيق كمثال تدريبي مبسط لفهم إدارة الحالة والتنقل بين الشاشات في <bdi dir="ltr">Flutter</bdi>.
 </p>
 
 <h2 dir="rtl" align="right">📸 لقطات من التطبيق</h2>
 
 <p align="center">
-  <img src="screenshots/home.png" width="280" alt="Student List">
+  <img src="screenshots/home.png" width="280" alt="قائمة الطلاب">
   &nbsp;&nbsp;
-  <img src="screenshots/add_student.png" width="280" alt="Add Student">
+  <img src="screenshots/add_student.png" width="280" alt="إضافة طالب">
   &nbsp;&nbsp;
-  <img src="screenshots/edit_student.png" width="280" alt="Edit Student">
+  <img src="screenshots/edit_student.png" width="280" alt="تعديل بيانات الطالب">
 </p>
 
 <h2 dir="rtl" align="right">✨ المميزات</h2>
@@ -57,19 +78,13 @@
 <h3 dir="rtl" align="right">قائمة الطلاب</h3>
 
 <p dir="rtl" align="right">
-تعرض هذه الشاشة الطلاب باستخدام <bdi dir="ltr">ListView.builder</bdi>. عند الضغط على طالب، ينتقل التطبيق إلى شاشة تعديل بياناته.
+تعرض الشاشة قائمة الطلاب باستخدام <bdi dir="ltr">ListView.builder</bdi>. عند الضغط على طالب ينتقل التطبيق إلى شاشة تعديل بياناته.
 </p>
 
-<h3 dir="rtl" align="right">إضافة طالب</h3>
+<h3 dir="rtl" align="right">إضافة وتعديل طالب</h3>
 
 <p dir="rtl" align="right">
-تتيح هذه الشاشة إدخال الاسم الأول واسم العائلة والعمر، ثم حفظ الطالب وإضافته إلى القائمة.
-</p>
-
-<h3 dir="rtl" align="right">تعديل الطالب</h3>
-
-<p dir="rtl" align="right">
-تظهر بيانات الطالب المحدد داخل حقول الإدخال، ويمكن تعديلها وحفظ التغييرات مباشرة.
+تحتوي الشاشة على حقول إدخال للاسم الأول واسم العائلة والعمر، مع زر لحفظ الطالب الجديد أو تحديث بيانات الطالب الموجود.
 </p>
 
 <h2 dir="rtl" align="right">🧰 المتطلبات</h2>
@@ -113,12 +128,12 @@ lib/
 └── student_provider.dart      # إدارة قائمة الطلاب
 ```
 
-<h2 dir="rtl" align="right">🔮 أفكار للتطوير</h2>
+<h2 dir="rtl" align="right">🔮 أفكار للتطوير للمبتدئين</h2>
 
 <ul dir="rtl" align="right">
   <li>التحقق من حقول الإدخال وعرض رسائل الخطأ.</li>
-  <li>إضافة زر حذف وطريقة لتأكيد الحذف.</li>
-  <li>إضافة حقل التخصص إلى واجهة الإدخال والتعديل.</li>
+  <li>إضافة زر حذف مع تأكيد عملية الحذف.</li>
+  <li>إضافة حقل التخصص إلى شاشة الإضافة والتعديل.</li>
   <li>حفظ البيانات باستخدام <bdi dir="ltr">SQLite</bdi> أو <bdi dir="ltr">Shared Preferences</bdi>.</li>
   <li>كتابة اختبارات واجهة لحالات الإضافة والتعديل والحذف.</li>
 </ul>
@@ -126,5 +141,5 @@ lib/
 <hr>
 
 <p dir="rtl" align="center">
-مشروع بسيط ومناسب للتعلم والاستكشاف والتطوير باستخدام <bdi dir="ltr">Flutter</bdi>.
+مشروع بسيط ومناسب للمبتدئين للتعلم والاستكشاف والتطوير باستخدام <bdi dir="ltr">Flutter</bdi>.
 </p>
