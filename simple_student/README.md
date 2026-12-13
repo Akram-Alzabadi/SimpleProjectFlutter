@@ -164,7 +164,7 @@ simple_student/
 
 <h2 dir="rtl" align="right">🔮 أفكار للتطوير للمبتدئين</h2>
 
-<ul dir="rtl" align="right">
+<ul  align="right">
   <li>التحقق من حقول الإدخال وعرض رسائل الخطأ.</li>
   <li>منع حفظ بيانات الطالب عند بقاء الحقول فارغة.</li>
   <li>إضافة زر حذف باستخدام دالة <bdi dir="ltr">deleteStudent()</bdi>.</li>
