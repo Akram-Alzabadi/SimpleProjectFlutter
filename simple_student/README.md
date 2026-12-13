@@ -155,7 +155,7 @@ simple_student/
 
 <h2 dir="rtl" align="right">📦 الاعتماديات المستخدمة</h2>
 
-<ul dir="rtl" align="right">
+<ul dir="rtl" align="left">
   <li><bdi dir="ltr">provider: ^6.1.2</bdi></li>
   <li><bdi dir="ltr">cupertino_icons: ^1.0.8</bdi></li>
   <li><bdi dir="ltr">flutter_lints: ^5.0.0</bdi> للتحليل</li>
