@@ -37,13 +37,31 @@
 
 <h2 dir="rtl" align="right">📸 لقطات التطبيق</h2>
 
+<p dir="rtl" align="right">
+لقطات حقيقية من واجهات التطبيق تساعدك على استعراض رحلة الاستخدام قبل تشغيل الكود:
+</p>
+
 <div align="center">
 
-<img src="screenshots/home.png" width="280" alt="قائمة الطلاب">
-&nbsp;&nbsp;
-<img src="screenshots/add_student.png" width="280" alt="إضافة طالب">
-&nbsp;&nbsp;
-<img src="screenshots/edit_student.png" width="280" alt="تعديل بيانات الطالب">
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/home.png" width="280" alt="قائمة الطلاب">
+      <br>
+      <b>قائمة الطلاب</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/add_student.png" width="280" alt="إضافة طالب">
+      <br>
+      <b>إضافة طالب جديد</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/edit_student.png" width="280" alt="تعديل بيانات الطالب">
+      <br>
+      <b>تعديل بيانات الطالب</b>
+    </td>
+  </tr>
+</table>
 
 </div>
 
@@ -52,14 +70,14 @@
 <ul dir="rtl" align="right">
   <li>عرض الطلاب في قائمة باستخدام <bdi dir="ltr">ListView.builder</bdi>.</li>
   <li>إضافة طالب جديد بالاسم الأول واسم العائلة والعمر.</li>
-  <li>تعيين رقم معرف للطالب الجديد.</li>
+  <li>تعيين رقم معرف للطالب الجديد بناءً على وقت الإنشاء.</li>
   <li>فتح شاشة التعديل عند الضغط على طالب.</li>
   <li>تحديث بيانات الطالب الموجود عند الحفظ.</li>
   <li>إدارة بيانات الطلاب داخل الذاكرة باستخدام <bdi dir="ltr">StudentProvider</bdi>.</li>
 </ul>
 
 <p dir="rtl" align="right">
-<strong>ملاحظة:</strong> تُحفظ بيانات الطلاب مؤقتًا داخل الذاكرة ولا تُحفظ في قاعدة بيانات أو تخزين دائم حاليًا. ستفقد البيانات عند إعادة تشغيل التطبيق.
+<strong>ملاحظة:</strong> تُحفظ البيانات مؤقتًا داخل الذاكرة ولا تُحفظ في قاعدة بيانات أو تخزين دائم حاليًا. ستفقد البيانات عند إعادة تشغيل التطبيق.
 </p>
 
 <h2 dir="rtl" align="right">🛠️ التقنيات والمفاهيم المستخدمة</h2>
@@ -81,7 +99,7 @@
 <h3 dir="rtl" align="right">شاشة قائمة الطلاب</h3>
 
 <p dir="rtl" align="right">
-تعرض قائمة الطلاب المسجلين حاليًا، ويظهر لكل طالب اسمه وعمره وتخصصه. عند الضغط على الطالب ينتقل التطبيق إلى شاشة التعديل، وعند الضغط على الزر العائم ينتقل إلى شاشة الإضافة والتعديل لإنشاء طالب جديد.
+تعرض قائمة الطلاب المسجلين حاليًا، ويظهر لكل طالب اسمه وعمره وتخصصه. عند الضغط على طالب ينتقل التطبيق إلى شاشة التعديل، وعند الضغط على الزر العائم ينتقل إلى شاشة الإضافة والتعديل لإنشاء طالب جديد.
 </p>
 
 <h3 dir="rtl" align="right">شاشة الإضافة والتعديل</h3>
@@ -137,23 +155,22 @@ simple_student/
 
 <h2 dir="rtl" align="right">📦 الاعتماديات المستخدمة</h2>
 
-<ul dir="rtl" align="right">
-  <li><bdi dir="ltr">provider: ^6.1.2</bdi>.</li>
-  <li><bdi dir="ltr">cupertino_icons: ^1.0.8</bdi>.</li>
-  <li><bdi dir="ltr">flutter_lints: ^5.0.0</bdi> للتحليل.</li>
-  <li><bdi dir="ltr">flutter_test</bdi> لكتابة الاختبارات.</li>
+<ul align="left">
+  <li> <bdi dir="ltr">provider: ^6.1.2</bdi></li>
+  <li><bdi dir="ltr">cupertino_icons: ^1.0.8</bdi></li>
+  <li><bdi dir="ltr">flutter_lints: ^5.0.0</bdi></li>
+  <li><bdi dir="ltr">flutter_test</bdi></li>
 </ul>
 
 <h2 dir="rtl" align="right">🔮 أفكار للتطوير للمبتدئين</h2>
 
-<ul dir="rtl" align="right">
+<ul  align="right">
   <li>التحقق من حقول الإدخال وعرض رسائل الخطأ.</li>
   <li>منع حفظ بيانات الطالب عند بقاء الحقول فارغة.</li>
   <li>إضافة زر حذف باستخدام دالة <bdi dir="ltr">deleteStudent()</bdi>.</li>
   <li>إضافة حقل التخصص إلى شاشة الإدخال وقائمة العرض.</li>
   <li>حفظ البيانات باستخدام <bdi dir="ltr">SQLite</bdi> أو <bdi dir="ltr">Shared Preferences</bdi>.</li>
   <li>كتابة اختبارات للواجهة ولعمليات الإضافة والتعديل.</li>
-  <li>إضافة حالة واضحة عند عدم وجود طلاب.</li>
 </ul>
 
 <h2 dir="rtl" align="right">🤝 المساهمة</h2>
@@ -165,5 +182,7 @@ simple_student/
 <hr>
 
 <p dir="rtl" align="center">
-مشروع بسيط ومناسب للمبتدئين للتعلم والتدريب على تطوير التطبيقات باستخدام <bdi dir="ltr">Flutter</bdi>.
+مشروع بسيط ومناسب للمبتدئين للتعلم والتدريب على تطوير تطبيقات <bdi dir="ltr">Flutter</bdi>.
+<br>
+إذا أعجبك المشروع، شاركه مع زملائك وأضف له نجمة ⭐ لتشجيع المزيد من المشاريع التعليمية.
 </p>
